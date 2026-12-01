@@ -1,7 +1,7 @@
 {
   "app_name": "Encyclopédie de la Tunisie",
   "zim_recipe": "https://farm.openzim.org/recipes/wikipedia_fr_tunisie_app",
-  "zim_url": "https://staging.download.kiwix.org/zim/branded_apps/wikipedia_fr_tunisie-app_maxi_2026-04.zim",
+  "zim_url": "https://staging.download.kiwix.org/zim/branded_apps/wikipedia_fr_tunisie-app_maxi_2026-10.zim",
   "enforced_lang": "fr",
   "support_url": "https://donate.kiwix.org",
   "upload_bundle": true,
