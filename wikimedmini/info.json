@@ -1,7 +1,7 @@
 {
   "app_name": "Offline WikiMed mini",
   "recipe_url": "https://farm.openzim.org/recipes/mdwiki_app",
-  "zim_url": "https://staging.download.kiwix.org/zim/branded_apps/mdwiki_en_all-app_mini_2026-02.zim",
+  "zim_url": "https://staging.download.kiwix.org/zim/branded_apps/mdwiki_en_all-app_mini_2026-12.zim",
   "enforced_lang": "en",
   "support_url": "https://donate.kiwix.org",
   "upload_bundle": true,
