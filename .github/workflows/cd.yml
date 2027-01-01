@@ -97,6 +97,9 @@ jobs:
           java-version: 21
           distribution: temurin
 
+      - name: Install zim-tools (zimsplit)
+        run: sudo apt-get install -y zim-tools
+
       - name: Retrieving Kiwix Android source code
         run: |
           if [ -z "$REV_ID" ]; then
@@ -162,6 +165,9 @@ jobs:
         with:
           java-version: 21
           distribution: temurin
+
+      - name: Install zim-tools (zimsplit)
+        run: sudo apt-get install -y zim-tools
 
       - name: Retrieving Kiwix Android source code
         run: |
